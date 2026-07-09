@@ -1,0 +1,1211 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, sans-serif;
+}
+
+body {
+
+    background: #000;
+    color: #fff;
+}
+
+header {
+
+    width: 90%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 0;
+}
+
+.logo {
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+nav {
+
+    display: flex;
+    gap: 45px;
+}
+
+nav a {
+
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header button {
+
+    padding: 14px 30px;
+    border: none;
+    border-radius: 12px;
+    background: #222;
+    color: white;
+    cursor: pointer;
+}
+
+.hero {
+
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.hero h1 {
+
+    font-size: 110px;
+    font-weight: 700;
+}
+
+.category {
+
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+
+    margin-top: 35px;
+}
+
+.category button {
+
+    border: none;
+
+    background: #1d1d1d;
+
+    color: white;
+
+    padding: 14px 30px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+}
+
+ .category .active {
+
+    background: #ff5b0a !important;
+}
+
+.blogs {
+
+    width: 90%;
+
+    margin: 60px auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 30px;
+}
+
+.card {
+
+    width: 33%;
+
+    background: #151515;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    position: relative;
+}
+
+.card img {
+
+    width: 100%;
+
+    height: 300px;
+
+    object-fit: cover;
+}
+
+.content {
+
+    padding: 25px;
+}
+
+.content span {
+
+    background: #532d16;
+
+    color: #ff944d;
+
+    padding: 8px 18px;
+
+    border-radius: 20px;
+
+    font-size: 15px;
+
+    display: inline-block;
+}
+
+.content h2 {
+
+    margin-top: 20px;
+
+    font-size: 20px;
+
+    /* line-height: 42px; */
+}
+
+.content p {
+
+    margin-top: 20px;
+
+    color: #9f9f9f;
+
+    font-size: 18px;
+}
+
+.card:hover {
+
+    transform: translateY(-10px);
+
+    transition: .4s;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==========================================
+            GOOGLE FONT
+==========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+/*==========================================
+            RESET
+==========================================*/
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+ul {
+    list-style: none;
+}
+
+/*==========================================
+            CONTAINER
+==========================================*/
+
+.container {
+
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: auto;
+}
+
+/*==========================================
+            HEADER
+==========================================*/
+
+.gunaforycter {
+
+    text-align: center;
+
+    padding: 40px 0 60px;
+}
+
+.gunaforycter h1 {
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 64px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #fff;
+}
+
+.title-line {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 20px;
+
+    margin-top: 18px;
+}
+
+.title-line span {
+
+    width: 90px;
+
+    height: 2px;
+
+    background: #d27a1f;
+}
+
+.title-line i {
+
+    color: #d27a1f;
+
+    font-size: 20px;
+}
+
+/*==========================================
+            DRINK SECTION
+==========================================*/
+
+.drink-section {
+
+    width: 90%;
+
+    max-width: 1400px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 28px;
+}
+
+/*==========================================
+            CARD
+==========================================*/
+
+.drink-section .card {
+
+    position: relative;
+
+    background: #151515;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+    transition: .35s;
+    overflow: hidden;
+    width: 100%;
+
+}
+
+/* Active Card */
+
+ .drink-section .active {
+
+    border: 1px solid #ff8a1d;
+    
+
+    box-shadow:
+        0 0 12px rgba(255, 138, 29, .35),
+        0 0 35px rgba(255, 138, 29, .15);
+       
+}
+
+.drink-section .card:hover {
+
+    transform: translateY(-10px);
+
+    border-color: #ff8a1d;
+
+    box-shadow:
+        0 15px 35px rgba(255, 138, 29, .25);
+}
+
+/*==========================================
+            BADGE
+==========================================*/
+
+.badge {
+
+    position: absolute;
+
+    top: 18px;
+    left: 18px;
+
+    padding: 8px 14px;
+
+    border-radius: 30px;
+
+    border: 1px solid #ff8a1d;
+
+    color: #ff9b2f;
+
+    font-size: 13px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    background: rgba(255, 138, 29, .08);
+}
+
+.badge.new {
+
+    background: #2b1b10;
+}
+
+/*==========================================
+            DRINK IMAGE
+==========================================*/
+
+.drink-section .card img {
+
+    width: 180px;
+
+    height: 260px;
+
+    object-fit: cover;
+
+    margin: 25px auto;
+
+    transition: .35s;
+}
+
+.drink-section .card:hover img {
+
+    transform: scale(1.08);
+}
+
+/*==========================================
+            CARD TEXT
+==========================================*/
+
+.drink-section .card h2 {
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 32px;
+
+    margin-bottom: 10px;
+}
+
+.drink-section .card p {
+
+    color: #b5b5b5;
+
+    font-size: 15px;
+
+    margin-bottom: 22px;
+}
+
+.drink-section .card h3 {
+
+    color: #ff9824;
+
+    font-size: 32px;
+
+    font-weight: 600;
+}
+
+/*==========================================
+            CARD GLOW
+==========================================*/
+
+.drink-section .card::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: -120px;
+    left: -120px;
+
+    width: 250px;
+    height: 250px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 140, 30, .05);
+
+    transition: .5s;
+}
+
+.drink-section .card:hover::before {
+
+    transform: scale(1.3);
+}
+
+
+
+/*==========================================
+      DRINK CARD ADVANCED DESIGN
+==========================================*/
+
+/* Card Content */
+
+.drink-section .card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 470px;
+}
+
+/* Image Wrapper Animation */
+
+.card img {
+    filter: drop-shadow(0 18px 35px rgba(255, 120, 20, .25));
+    animation: floatDrink 5s ease-in-out infinite;
+}
+
+/* Floating Animation */
+
+@keyframes floatDrink {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+
+}
+
+/* Hover Animation */
+
+.drink-section .card:hover img {
+
+    transform: scale(1.08) rotate(-3deg);
+
+    filter: drop-shadow(0 25px 45px rgba(255, 150, 30, .45));
+}
+
+/*==========================================
+        CARD TITLE
+==========================================*/
+
+.drink-section .card h2 {
+
+    margin-top: 8px;
+
+    font-size: 20px;
+
+    font-weight: 600;
+
+    color: #fff;
+
+    transition: .3s;
+}
+
+.drink-section .card:hover h2 {
+
+    color: #ffb04c;
+}
+
+/* Subtitle */
+
+.drink-section .card p {
+
+    font-size: 14px;
+
+    color: #999;
+
+    margin: 12px 0 18px;
+}
+
+/* Price */
+
+.drink-section .card h3 {
+
+    font-size: 30px;
+
+    color: #ff8d1c;
+
+    font-weight: 700;
+
+    transition: .3s;
+}
+
+.drink-section .card:hover h3 {
+
+    transform: scale(1.05);
+}
+
+/*==========================================
+          CARD BORDER EFFECT   
+==========================================*/
+
+.drink-section .card::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 25px;
+
+    padding: 1px;
+
+    background: linear-gradient(180deg,
+            rgba(255, 140, 20, .4),
+            transparent,
+            rgba(255, 140, 20, .25));
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask-composite: exclude;
+
+    opacity: 0;
+
+    transition: .35s;
+}
+
+.drink-section .card:hover::after {
+
+    opacity: 1;
+}
+
+/*==========================================
+        GLOW EFFECT
+==========================================*/
+
+.drink-section .card::before {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+
+    bottom: -80px;
+
+    transform: translateX(-50%);
+
+    width: 220px;
+
+    height: 120px;
+
+    background: rgba(255, 125, 0, .18);
+
+    filter: blur(45px);
+
+    opacity: 0;
+
+    transition: .4s;
+}
+
+.drink-section .card:hover::before {
+
+    opacity: 1;
+}
+
+/*==========================================
+        BADGE
+==========================================*/
+
+.badge {
+
+    z-index: 20;
+
+    font-size: 12px;
+
+    font-weight: 500;
+
+    letter-spacing: .5px;
+}
+
+.badge i {
+
+    color: #ff9c2e;
+}
+
+/*==========================================
+        ACTIVE CARD
+==========================================*/
+
+.drink-section .card.active {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 0 15px rgba(255, 130, 25, .30),
+        0 0 50px rgba(255, 130, 25, .15);
+}
+
+/*==========================================
+        HOVER SHADOW
+==========================================*/
+
+.drink-section .card:hover {
+
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, .6),
+        0 0 30px rgba(255, 130, 20, .25);
+}
+
+/*==========================================
+        TRANSITIONS
+==========================================*/
+
+.card,
+.card img,
+.card h2,
+.card h3,
+.badge {
+
+    transition: all .35s ease;
+}
+
+
+/*==========================================
+        CHEF SPECIAL SECTION
+==========================================*/
+
+.chef {
+
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 70px auto;
+
+    background: #131313;
+
+    border: 1px solid rgba(255, 255, 255, .08);
+
+    border-radius: 28px;
+
+    padding: 45px;
+
+    display: grid;
+
+    grid-template-columns: 320px 1fr 220px;
+
+    gap: 40px;
+
+    align-items: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, .55);
+}
+
+/*==========================================
+        LEFT IMAGE
+==========================================*/
+
+.chef-left {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chef-left img {
+
+    width: 300px;
+
+    transition: .4s;
+
+    filter: drop-shadow(0 18px 40px rgba(255, 120, 20, .18));
+}
+
+.chef:hover .chef-left img {
+
+    transform: scale(1.05) rotate(-2deg);
+}
+
+/*==========================================
+        CONTENT
+==========================================*/
+
+.chef-content span {
+
+    color: #ff9728;
+
+    letter-spacing: 4px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.chef-content h2 {
+
+    font-family: 'Cinzel', serif;
+
+    font-size: 52px;
+
+    margin: 18px 0;
+
+    line-height: 1.2;
+}
+
+.chef-content h4 {
+
+    color: #d6d6d6;
+
+    font-size: 22px;
+
+    font-weight: 400;
+
+    margin-bottom: 25px;
+}
+
+.chef-content p {
+
+    color: #9a9a9a;
+
+    line-height: 2;
+
+    max-width: 620px;
+
+    margin-bottom: 35px;
+}
+
+/*==========================================
+        BUTTON
+==========================================*/
+
+.chef-content button {
+
+    border: 1px solid #ff8b1f;
+
+    background: transparent;
+
+    color: #ff9a2f;
+
+    padding: 16px 36px;
+
+    border-radius: 50px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    transition: .35s;
+}
+
+.chef-content button i {
+
+    transition: .35s;
+}
+
+.chef-content button:hover {
+
+    background: #ff8b1f;
+
+    color: #111;
+
+    box-shadow:
+        0 10px 35px rgba(255, 140, 20, .35);
+}
+
+.chef-content button:hover i {
+
+    transform: translateX(8px);
+}
+
+/*==========================================
+        LEAF IMAGE
+==========================================*/
+
+.chef-leaf {
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: flex-end;
+}
+
+.chef-leaf img {
+
+    width: 100%;
+
+    opacity: .18;
+
+    transition: .4s;
+}
+
+.chef:hover .chef-leaf img {
+
+    opacity: .35;
+
+    transform: scale(1.08);
+}
+
+/*==========================================
+        BACKGROUND GLOW
+==========================================*/
+
+.chef::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    background: rgba(255, 120, 20, .08);
+
+    border-radius: 50%;
+
+    left: -120px;
+    top: -120px;
+
+    filter: blur(90px);
+}
+
+.chef::after {
+
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    right: -70px;
+    bottom: -70px;
+
+    background: rgba(255, 120, 20, .08);
+
+    border-radius: 50%;
+
+    filter: blur(80px);
+}
+
+/*==========================================
+        HOVER
+==========================================*/
+
+.chef {
+
+    transition: .4s;
+}
+
+.chef:hover {
+
+    border-color: #ff8b1f;
+
+    box-shadow:
+        0 25px 55px rgba(255, 140, 20, .15);
+}
+
+
+/*==========================================
+            FOOTER
+==========================================*/
+
+footer {
+
+    width: 90%;
+    max-width: 1400px;
+
+    margin: 70px auto 30px;
+
+    padding: 30px 0;
+
+    border-top: 1px solid rgba(255, 255, 255, .08);
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+}
+
+/*==========================================
+            COPYRIGHT
+==========================================*/
+
+.copy {
+
+    font-size: 15px;
+
+    color: #8f8f8f;
+
+    letter-spacing: 1px;
+}
+
+/*==========================================
+            FOOTER MENU
+==========================================*/
+
+footer ul {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 35px;
+}
+
+footer ul li a {
+
+    color: #d8d8d8;
+
+    font-size: 15px;
+
+    transition: .35s;
+
+    position: relative;
+}
+
+footer ul li a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #ff8b1f;
+
+    transition: .35s;
+}
+
+footer ul li a:hover {
+
+    color: #ff9b34;
+}
+
+footer ul li a:hover::after {
+
+    width: 100%;
+}
+
+/*==========================================
+            SOCIAL
+==========================================*/
+
+.social {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+}
+
+.social span {
+
+    color: #999;
+
+    font-size: 15px;
+
+    margin-right: 8px;
+}
+
+.social a {
+
+    width: 46px;
+    height: 46px;
+
+    border-radius: 50%;
+
+    border: 1px solid rgba(255, 255, 255, .12);
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    color: #fff;
+
+    transition: .35s;
+}
+
+.social a:hover {
+
+    background: #ff8b1f;
+
+    border-color: #ff8b1f;
+
+    color: #111;
+
+    transform: translateY(-6px);
+
+    box-shadow: 0 10px 25px rgba(255, 140, 20, .35);
+}
+
+.social i {
+
+    font-size: 18px;
+}
+
+/*==========================================
+        GLOBAL HOVER EFFECTS
+==========================================*/
+
+button,
+.card,
+.social a,
+footer ul li a {
+
+    transition: all .35s ease;
+}
+
+/*==========================================
+            SCROLLBAR
+==========================================*/
+
+::-webkit-scrollbar {
+
+    width: 5px;
+}
+
+::-webkit-scrollbar-track {
+
+    background: #111;
+}
+
+::-webkit-scrollbar-thumb {
+
+    background: #ff8b1f;
+
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+
+    background: #ffb04d;
+}
+
+/*==========================================
+            TEXT SELECTION
+==========================================*/
+
+::selection {
+
+    background: #ff8b1f;
+
+    color: #111;
+}
+
+/*==========================================
+            FADE ANIMATION
+==========================================*/
+
+@keyframes fadeUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(40px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+    }
+}
+
+.gunaforycter,
+.card,
+.chef,
+footer {
+
+    animation: fadeUp .8s ease;
+}
+
+/*==========================================
+        ORANGE GLOW
+==========================================*/
+
+body::before {
+
+    content: "";
+
+    position: fixed;
+
+    width: 450px;
+    height: 450px;
+
+    top: -180px;
+    right: -180px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 140, 20, .05);
+
+    filter: blur(120px);
+
+    pointer-events: none;
+}
+
+body::after {
+
+    content: "";
+
+    position: fixed;
+
+    width: 350px;
+    height: 350px;
+
+    bottom: -140px;
+    left: -140px;
+
+    border-radius: 50%;
+
+    background: rgba(255, 140, 20, .04);
+
+    filter: blur(120px);
+
+    pointer-events: none;
+}
